@@ -8,7 +8,7 @@
 이 저장소에는 세 가지가 들어 있습니다.
 - 그 판단을 **데이터에서 뽑은 숫자와 담당자와 합의한 규칙**으로 옮긴 알고리즘
 - SCM 엑셀을 직접 채우는 실행 프로그램
-- 알고리즘을 만든 과정을 보여 주는 **분석 노트북 9개**
+- 알고리즘을 만든 과정을 보여 주는 **분석 노트북 10개**
 
 ![요약 대시보드](reports/figures/09_dashboard.png)
 
@@ -84,7 +84,7 @@ src/                     배정 알고리즘·실행 프로그램(현업에서 �
 analysis/common.py       노트북 공통: 데이터 읽기, 컨테이너 단위 정리, 백테스트
 notebooks/               분석 노트북 01~10(실행 결과 포함)
 notebooks_src/           노트북 원본(# %% 셀 형식 .py)
-reports/figures/         그래프 PNG 24장
+reports/figures/         그래프 PNG 27장
 tests/                   알고리즘 테스트 43개(pytest)
 data/raw/                2025·2026 이송 실적(CSV)
 tools/build_notebooks.py notebooks_src → notebooks 실행·생성
@@ -95,7 +95,7 @@ tools/build_notebooks.py notebooks_src → notebooks 실행·생성
 ```bash
 pip install -r requirements.txt
 python -m pytest tests                 # 알고리즘 테스트 43개
-python tools/build_notebooks.py        # 노트북 01~09 다시 실행 + 그래프 재생성
+python tools/build_notebooks.py        # 노트북 01~09 다시 실행 + 그래프 재생성(10번은 PyTorch 필요)
 pip install -r requirements-torch.txt  # (선택) PyTorch 설치
 python tools/build_notebooks.py 10     # PyTorch 신경망 학습·비교 노트북
 ```
