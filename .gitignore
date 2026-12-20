@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+# 현업 SCM 원본·백업·로그는 올리지 않음
+*.xlsm
+*.xlsx
+~$*
+백업/
+로그/
+scm_write.lock
