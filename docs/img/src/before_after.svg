@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+<rect width="1200" height="470" rx="16" fill="#ffffff"/>
+<text x="60" y="58" font-size="28" font-weight="700" fill="#1F2A44">컨테이너 입고 배정, 마감 넘김 495대 → 87대</text>
+<text x="60" y="90" font-size="17" fill="#5B6475">항구에 도착한 수입 컨테이너를 어느 물류센터에, 며칠에 들여올지 규칙대로 자동으로 정합니다 (2026년 실적 기준)</text>
+<rect x="60" y="120" width="520" height="250" rx="14" fill="#FFF6EC" stroke="#F2D3AE"/>
+<text x="88" y="160" font-size="19" font-weight="700" fill="#B7651B">이전: 담당자가 엑셀로 하나씩</text>
+<text x="88" y="200" font-size="17" fill="#3D4657">① 도착 컨테이너를 보고 센터를 판단</text>
+<text x="88" y="230" font-size="17" fill="#3D4657">② 센터별 하루 처리량을 머릿속으로 계산</text>
+<text x="88" y="260" font-size="17" fill="#3D4657">③ 물량이 몰리면 마감일을 넘기기 일쑤</text>
+<text x="88" y="290" font-size="17" fill="#3D4657">④ 담당자마다 기준이 조금씩 다름</text>
+<text x="88" y="340" font-size="28" font-weight="800" fill="#B7651B">2026년 마감 넘김 495대</text>
+<text x="600" y="255" font-size="40" font-weight="800" fill="#8A96AA">→</text>
+<rect x="640" y="120" width="500" height="250" rx="14" fill="#EAF6EF" stroke="#BFE3CC"/>
+<text x="668" y="160" font-size="19" font-weight="700" fill="#23794A">지금: 알고리즘이 먼저 배정</text>
+<text x="668" y="200" font-size="17" fill="#3D4657">① 마감이 급한 컨테이너부터 배정</text>
+<text x="668" y="230" font-size="17" fill="#3D4657">② 센터별 하루 처리량 한도를 지킴</text>
+<text x="668" y="260" font-size="17" fill="#3D4657">③ 실내기·실외기는 같은 센터로 묶음</text>
+<text x="668" y="290" font-size="17" fill="#3D4657">④ 담당자는 결과를 확인·수정</text>
+<text x="668" y="340" font-size="28" font-weight="800" fill="#23794A">같은 물량에서 87대 (2026년)</text>
+<text x="60" y="420" font-size="17" fill="#1F2A44"><tspan font-weight="700">단, 2025년처럼 몇 주씩 물량이 몰린 해에는</tspan> 처리량 한도를 지키느라 오히려 늘었습니다(217 → 279대). 실제 운영은 이때 한도를 넘겨 처리했습니다.</text>
+</svg>
